@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Open Day Niềng Răng 2026 – Nha khoa Phương Dentist</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    .gradient-bg {
+      background: linear-gradient(135deg, #0B2F5F 0%, #1A4A7A 100%);
+    }
+    .btn-primary {
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.2);
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px 0 rgba(0, 0, 0, 0.25);
+    }
+    .countdown-box {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      border-radius: 1rem;
+      padding: 0.75rem 1rem;
+      text-align: center;
+      min-width: 80px;
+    }
+    .form-input:focus {
+      ring: 2px solid #0B2F5F;
+      border-color: #0B2F5F;
+      outline: none;
+    }
+    .benefit-card {
+      transition: all 0.2s;
+    }
+    .benefit-card:hover {
+      transform: translateY(-6px);
+    }
+    iframe {
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- HEADER / NAV -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-5 py-3 flex justify-between items-center flex-wrap">
+      <div class="flex items-center space-x-2">
+        <i class="fas fa-tooth text-2xl text-blue-700"></i>
+        <span class="font-bold text-xl text-gray-800">Nha khoa <span class="text-blue-700">Phương Dentist</span></span>
+      </div>
+      <div class="hidden md:flex space-x-6 text-gray-600 font-medium">
+        <a href="#about" class="hover:text-blue-700">Sự kiện</a>
+        <a href="#benefits" class="hover:text-blue-700">Lợi ích</a>
+        <a href="#register" class="hover:text-blue-700">Đăng ký ngay</a>
+      </div>
+      <a href="#register" class="bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-semibold shadow-md hover:bg-blue-800 transition">Nhận ưu đãi</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION với VIDEO giới thiệu -->
+  <section class="relative gradient-bg text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <!-- Pattern decoration -->
+      <div class="absolute top-0 left-0 w-full h-full bg-[url('data:image/svg+xml,%3Csvg...')]"></div>
+    </div>
+    <div class="container mx-auto px-5 py-12 md:py-20 relative z-10">
+      <div class="flex flex-col lg:flex-row items-center gap-12">
+        <!-- Left content -->
+        <div class="flex-1 text-center lg:text-left">
+          <span class="bg-yellow-400 text-gray-900 text-sm font-bold px-4 py-1.5 rounded-full inline-block mb-4">🔥 SỰ KIỆN ĐẶC BIỆT 🔥</span>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+            OPEN DAY <span class="text-yellow-300">NIỀNG RĂNG</span> 2026
+          </h1>
+          <p class="text-lg md:text-xl text-blue-100 mb-2">📅 <strong>Chủ Nhật, ngày 23 tháng 05 năm 2026</strong> | 8:00 – 17:00</p>
+          <p class="text-md md:text-lg text-gray-200 mb-6">📍 Tại Nha khoa Phương Dentist – 23 Lê Viết Thuật, TP. Vinh, Nghệ An</p>
+          <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-4 md:p-5 inline-block w-full md:w-auto">
+            <p class="font-bold text-xl mb-2"><i class="fas fa-gift text-yellow-300 mr-2"></i> QUÀ TẶNG ĐẦU TIÊN:</p>
+            <p class="text-2xl font-black text-yellow-200">🎁 TẶNG 1.200.000đ CHỤP PHIM CT/CBCT 3D</p>
+            <p class="text-sm text-gray-200 mt-1">(Chỉ dành cho 20 khách đặt hẹn sớm nhất)</p>
+          </div>
+          <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="#register" class="btn-primary bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-8 rounded-full text-center text-lg"><i class="fas fa-calendar-check mr-2"></i> Đăng ký ngay</a>
+            <a href="#video" class="border-2 border-white hover:bg-white hover:text-blue-800 text-white font-semibold py-3 px-8 rounded-full text-center transition"><i class="fas fa-play-circle mr-2"></i> Xem video giới thiệu</a>
+          </div>
+        </div>
+        <!-- Right: Video preview -->
+        <div class="flex-1 w-full" id="video">
+          <div class="bg-black/30 rounded-2xl p-2 shadow-2xl">
+            <iframe class="w-full rounded-xl aspect-video" src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=abc123&autoplay=0" title="Video giới thiệu niềng răng" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <p class="text-center text-sm text-gray-200 mt-2">✨ Trải nghiệm công nghệ mô phỏng 3D – thấy trước nụ cười tương lai</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN TIMER -->
+  <section class="bg-white py-8 shadow-md">
+    <div class="container mx-auto px-5 text-center">
+      <p class="text-gray-500 uppercase tracking-wider text-sm">SỰ KIỆN DIỄN RA SAU</p>
+      <div class="flex flex-wrap justify-center gap-4 mt-3" id="countdown">
+        <div class="countdown-box bg-gray-900 text-white"><span id="days" class="text-3xl font-bold">00</span><br>Ngày</div>
+        <div class="countdown-box bg-gray-900 text-white"><span id="hours" class="text-3xl font-bold">00</span><br>Giờ</div>
+        <div class="countdown-box bg-gray-900 text-white"><span id="minutes" class="text-3xl font-bold">00</span><br>Phút</div>
+        <div class="countdown-box bg-gray-900 text-white"><span id="seconds" class="text-3xl font-bold">00</span><br>Giây</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LỢI ÍCH & CHI TIẾT CHƯƠNG TRÌNH -->
+  <section id="benefits" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-5">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800">🌟 Bạn sẽ nhận được gì tại Open Day?</h2>
+        <div class="w-24 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="benefit-card bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-xl transition">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-x-ray text-blue-700 text-2xl"></i></div>
+          <h3 class="text-xl font-bold mb-2">Chụp CT 3D miễn phí</h3>
+          <p class="text-gray-600">Phân tích cấu trúc xương hàm chính xác tuyệt đối, trị giá 1.200.000đ</p>
+        </div>
+        <div class="benefit-card bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-xl transition">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-user-md text-blue-700 text-2xl"></i></div>
+          <h3 class="text-xl font-bold mb-2">Tư vấn 1-1 với bác sĩ</h3>
+          <p class="text-gray-600">Đội ngũ chuyên sâu về chỉnh nha, giải đáp mọi thắc mắc</p>
+        </div>
+        <div class="benefit-card bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-xl transition">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-robot text-blue-700 text-2xl"></i></div>
+          <h3 class="text-xl font-bold mb-2">AI mô phỏng nụ cười</h3>
+          <p class="text-gray-600">Xem trước kết quả sau niềng chỉ trong 5 phút – công nghệ mới nhất</p>
+        </div>
+        <div class="benefit-card bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-xl transition">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-chart-line text-blue-700 text-2xl"></i></div>
+          <h3 class="text-xl font-bold mb-2">Ưu đãi niềng "khủng"</h3>
+          <p class="text-gray-600">Giảm trực tiếp 10-20% chi phí niềng + trả góp 0% lãi suất</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LỘ TRÌNH SỰ KIỆN -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-5">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-bold text-gray-800">📋 Chương trình Open Day</h2>
+        <p class="text-gray-500 mt-2">Một ngày trải nghiệm đầy cảm hứng</p>
+      </div>
+      <div class="flex flex-col md:flex-row justify-center gap-5 max-w-4xl mx-auto">
+        <div class="border-l-4 border-blue-600 pl-5 py-2 bg-gray-50 rounded-r-xl shadow-sm flex-1"><span class="font-black text-blue-700">08:00 – 09:30</span><br>Đón tiếp, tham quan nha khoa công nghệ cao</div>
+        <div class="border-l-4 border-blue-600 pl-5 py-2 bg-gray-50 rounded-r-xl shadow-sm flex-1"><span class="font-black text-blue-700">09:30 – 11:30</span><br>Hội thảo: "Niềng răng an toàn – thẩm mỹ vượt trội"</div>
+        <div class="border-l-4 border-blue-600 pl-5 py-2 bg-gray-50 rounded-r-xl shadow-sm flex-1"><span class="font-black text-blue-700">13:30 – 17:00</span><br>Thăm khám miễn phí, chụp CT & tư vấn lộ trình</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM ĐĂNG KÝ (trang đích chuyển đổi) -->
+  <section id="register" class="py-16 gradient-bg text-white">
+    <div class="container mx-auto px-5 max-w-4xl">
+      <div class="text-center mb-8">
+        <i class="fas fa-calendar-alt text-5xl mb-3 text-yellow-300"></i>
+        <h2 class="text-3xl md:text-4xl font-bold">ĐĂNG KÝ NHẬN ƯU ĐÃI NGAY HÔM NAY</h2>
+        <p class="text-blue-100 mt-2 text-lg">Chỉ còn <span class="font-bold text-yellow-200">20 suất chụp CT miễn phí</span> – điền form bên dưới để giữ chỗ</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-2xl p-6 md:p-8 text-gray-800">
+        <form id="leadForm" action="https://formsubmit.co/your-email@example.com" method="POST">
+          <!-- Thay your-email@example.com bằng email thật của nha khoa, ví dụ: contact@phuongdentist.com -->
+          <input type="hidden" name="_subject" value="Đăng ký Open Day Niềng răng - Nha khoa Phương Dentist">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://your-website.com/cam-on.html"> <!-- Sau khi gửi sẽ chuyển hướng, tạm thời để # -->
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block font-semibold mb-1">Họ và tên <span class="text-red-500">*</span></label>
+              <input type="text" name="Họ tên" required class="form-input w-full border border-gray-300 rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Số điện thoại <span class="text-red-500">*</span></label>
+              <input type="tel" name="Số điện thoại" required class="form-input w-full border border-gray-300 rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Email</label>
+              <input type="email" name="Email" class="form-input w-full border border-gray-300 rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none">
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Độ tuổi</label>
+              <select name="Độ tuổi" class="w-full border border-gray-300 rounded-xl px-4 py-3 bg-white">
+                <option>Dưới 18 tuổi</option>
+                <option>18-25 tuổi</option>
+                <option>26-35 tuổi</option>
+                <option>Trên 35 tuổi</option>
+              </select>
+            </div>
+          </div>
+          <div class="mt-6">
+            <label class="flex items-start gap-3 text-sm">
+              <input type="checkbox" required class="mt-1"> <span>Tôi đồng ý nhận thông tin tư vấn từ Nha khoa Phương Dentist và xác nhận tham gia sự kiện ngày 23/05/2026.</span>
+            </label>
+          </div>
+          <div class="mt-8">
+            <button type="submit" class="btn-primary w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-4 rounded-xl text-xl transition"><i class="fas fa-check-circle mr-2"></i> ĐẶT HẸN NGAY – GIỮ SUẤT CT MIỄN PHÍ</button>
+            <p class="text-xs text-center text-gray-500 mt-4">* Chúng tôi sẽ gọi lại xác nhận trong vòng 24h. Chỉ 20 suất ưu đãi đầu tiên.</p>
+          </div>
+        </form>
+      </div>
+      <p class="text-center text-blue-100 text-sm mt-6"><i class="fas fa-lock"></i> Thông tin của bạn được bảo mật tuyệt đối</p>
+    </div>
+  </section>
+
+  <!-- BẢN ĐỒ VÀ THÔNG TIN LIÊN HỆ -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-5">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="text-2xl font-bold text-gray-800 mb-4"><i class="fas fa-map-marker-alt text-blue-600 mr-2"></i> Địa điểm tổ chức</h3>
+          <p class="text-gray-600 mb-2"><strong>Nha khoa Phương Dentist</strong><br>23 Lê Viết Thuật, TP. Vinh, Nghệ An</p>
+          <p class="text-gray-600 mb-4">📞 Hotline tư vấn: <a href="tel:0912345678" class="text-blue-700 font-semibold">0912 345 678</a> (Zalo/Viber)</p>
+          <div class="flex gap-3 mt-4">
+            <a href="#" class="bg-blue-600 text-white p-3 rounded-full w-12 h-12 flex items-center justify-center hover:bg-blue-700"><i class="fab fa-facebook-f text-xl"></i></a>
+            <a href="#" class="bg-pink-500 text-white p-3 rounded-full w-12 h-12 flex items-center justify-center hover:bg-pink-600"><i class="fab fa-instagram text-xl"></i></a>
+            <a href="#" class="bg-green-500 text-white p-3 rounded-full w-12 h-12 flex items-center justify-center hover:bg-green-600"><i class="fab fa-zalo"></i></a>
+          </div>
+        </div>
+        <div class="h-64 md:h-80 rounded-xl overflow-hidden shadow-lg">
+          <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3828.218217738937!2d105.673916!3d18.672482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3139ce4d8f1a6f2f%3A0x2f3e5a8c7b9d4e1!2zMjMgTMOqIFZp4bq_dCBUaHXhuq1ULCBWxINuZyB0aOG7hy4sIFRow6BuaCBwaOG7kSBOZ2jhu4cgQW4!5e0!3m2!1svi!2s!4v1712345678901" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 py-8 text-center text-sm">
+    <p>© 2026 Nha khoa Phương Dentist – Chuẩn mực y khoa, chữ tâm người bác sĩ</p>
+    <p class="mt-1">* Chương trình áp dụng cho khách hàng đặt hẹn trước ngày 23/05/2026, số lượng có hạn.</p>
+  </footer>
+
+  <script>
+    // Đếm ngược đến ngày 23/05/2026 00:00:00 (giờ Việt Nam)
+    function countdownTimer() {
+      const eventDate = new Date(2026, 4, 23, 0, 0, 0); // Tháng 4 = 5 trong JS (0-11)
+      const now = new Date();
+      const diff = eventDate - now;
+      
+      if (diff <= 0) {
+        document.getElementById('days').innerText = '00';
+        document.getElementById('hours').innerText = '00';
+        document.getElementById('minutes').innerText = '00';
+        document.getElementById('seconds').innerText = '00';
+        return;
+      }
+      
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (86400000)) / (3600000));
+      const minutes = Math.floor((diff % 3600000) / 60000);
+      const seconds = Math.floor((diff % 60000) / 1000);
+      
+      document.getElementById('days').innerText = days < 10 ? '0' + days : days;
+      document.getElementById('hours').innerText = hours < 10 ? '0' + hours : hours;
+      document.getElementById('minutes').innerText = minutes < 10 ? '0' + minutes : minutes;
+      document.getElementById('seconds').innerText = seconds < 10 ? '0' + seconds : seconds;
+    }
+    
+    setInterval(countdownTimer, 1000);
+    countdownTimer();
+
+    // Xử lý hiển thị thông báo khi form gửi thành công (vì dùng formsubmit nên sẽ redirect)
+    // Nếu muốn gửi AJAX, có thể custom, nhưng formsubmit đơn giản. Chú ý thay email thật trong action.
+    const form = document.getElementById('leadForm');
+    if (form) {
+      form.addEventListener('submit', function(e) {
+        // Không ngăn chặn vì sẽ submit sang formsubmit
+        // Bạn có thể thêm loading tùy ý
+        const btn = form.querySelector('button[type="submit"]');
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Đang gửi...';
+        btn.disabled = true;
+        // Form sẽ tự redirect theo _next hoặc về trang mặc định
+      });
+    }
+  </script>
+  <!-- HƯỚNG DẪN SỬ DỤNG: 
+    1. Thay email trong action="https://formsubmit.co/your-email@example.com" bằng email thật của nha khoa (vd: info@phuongdentist.vn)
+    2. Thay link YouTube trong iframe bằng video giới thiệu thực tế của nha khoa.
+    3. Có thể tùy chỉnh màu sắc, hình ảnh theo thương hiệu.
+    4. Tạo file "cam-on.html" hoặc thay đổi _next để cảm ơn khách hàng sau khi đăng ký.
+  -->
+</body>
+</html>
